@@ -1,0 +1,12 @@
+[workspace]
+members = [
+    "2026/*",
+    "test"
+]
+exclude = [ "template" ]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+authors = ["TomBlanx"]
+description = "advent of code"
